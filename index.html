@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veloura | Premium Restaurant Template</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Remix Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- Swiper CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Veloura</a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="reservation.html" class="nav-link">Reservation</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="reservation.html" class="btn btn-primary desktop-btn">Book a Table</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+          <i class="ri-menu-line"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section">
+      <div class="hero-overlay"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+
+      <div class="container hero-content">
+        <p class="hero-subtitle reveal">Fine Dining in the Heart of the City</p>
+
+        <h1 class="hero-title reveal">
+          Curated Flavors,
+          <span>Timeless Evenings</span>
+        </h1>
+
+        <p class="hero-description reveal">
+          Experience chef-crafted dining, refined ambience, and memorable hospitality.
+          From intimate dinners to elegant celebrations, Veloura is designed for guests
+          who value taste, atmosphere, and service.
+        </p>
+
+        <div class="hero-buttons reveal">
+          <a href="reservation.html" class="btn btn-primary">Reserve a Table</a>
+          <a href="menu.html" class="btn btn-outline">Explore Menu</a>
+        </div>
+
+        <div class="hero-trust-strip reveal">
+          <div class="hero-trust-item">
+            <i class="ri-star-fill"></i>
+            <span>4.9 Guest Rating</span>
+          </div>
+          <div class="hero-trust-item">
+            <i class="ri-map-pin-line"></i>
+            <span>Central New Delhi</span>
+          </div>
+          <div class="hero-trust-item">
+            <i class="ri-time-line"></i>
+            <span>Open Today · 12 PM – 11 PM</span>
+          </div>
+        </div>
+
+        <div class="luxury-ribbon-card scroll-reveal-card">
+          <div class="luxury-ribbon-inner">
+            <span class="luxury-ribbon-label">Tonight at Veloura</span>
+            <h3>Reservations Recommended</h3>
+            <p>Private dining, chef specials, and limited evening seating available.</p>
+          </div>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="hero-stat">
+            <h3>12+</h3>
+            <p>Years of Dining Legacy</p>
+          </div>
+          <div class="hero-stat">
+            <h3>50+</h3>
+            <p>Signature Creations</p>
+          </div>
+          <div class="hero-stat">
+            <h3>10K+</h3>
+            <p>Delighted Guests Served</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK INFO STRIP -->
+    <section class="home-info-strip">
+      <div class="container">
+        <div class="home-info-grid">
+          <div class="home-info-card">
+            <i class="ri-restaurant-line"></i>
+            <div>
+              <h4>Chef-Curated Dining</h4>
+              <p>A refined menu built around premium ingredients and seasonal inspiration.</p>
+            </div>
+          </div>
+
+          <div class="home-info-card">
+            <i class="ri-cup-line"></i>
+            <div>
+              <h4>Elegant Ambience</h4>
+              <p>Warm lighting, intimate seating, and a setting designed for memorable evenings.</p>
+            </div>
+          </div>
+
+          <div class="home-info-card">
+            <i class="ri-calendar-check-line"></i>
+            <div>
+              <h4>Simple Reservations</h4>
+              <p>Reserve in moments for date nights, private dinners, or special celebrations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE CAROUSEL -->
+    <section class="signature-carousel section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="section-tag">Chef's Selection</p>
+          <h2 class="section-title">A Luxury Dining Showcase</h2>
+          <p class="section-subtext">
+            Discover a curated selection of signature dishes crafted to impress at first glance
+            and memorable long after the last bite.
+          </p>
+        </div>
+
+        <div class="swiper signature-swiper reveal">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="signature-slide-card">
+                <div class="signature-slide-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80"
+                    alt="Flame grilled steak"
+                  />
+                </div>
+                <div class="signature-slide-content">
+                  <span class="slide-tag">Chef's Signature</span>
+                  <h3>Flame Grilled Steak</h3>
+                  <p>
+                    Premium grilled steak with roasted vegetables, herb butter, and a rich house reduction.
+                  </p>
+                  <div class="slide-meta">
+                    <span>₹899</span>
+                    <a href="menu.html" class="btn btn-outline">View Menu</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="swiper-slide">
+              <article class="signature-slide-card">
+                <div class="signature-slide-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1200&q=80"
+                    alt="Truffle cream pasta"
+                  />
+                </div>
+                <div class="signature-slide-content">
+                  <span class="slide-tag">Luxury Pasta</span>
+                  <h3>Truffle Cream Pasta</h3>
+                  <p>
+                    Handmade pasta folded in velvety truffle cream with parmesan and fresh herbs.
+                  </p>
+                  <div class="slide-meta">
+                    <span>₹649</span>
+                    <a href="menu.html" class="btn btn-outline">View Menu</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="swiper-slide">
+              <article class="signature-slide-card">
+                <div class="signature-slide-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80"
+                    alt="Artisan burrata pizza"
+                  />
+                </div>
+                <div class="signature-slide-content">
+                  <span class="slide-tag">Stone-Baked</span>
+                  <h3>Artisan Burrata Pizza</h3>
+                  <p>
+                    Fresh burrata, basil, cherry tomatoes, and olive oil on a crisp baked base.
+                  </p>
+                  <div class="slide-meta">
+                    <span>₹729</span>
+                    <a href="menu.html" class="btn btn-outline">View Menu</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="swiper-slide">
+              <article class="signature-slide-card">
+                <div class="signature-slide-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80"
+                    alt="Chocolate lava cake"
+                  />
+                </div>
+                <div class="signature-slide-content">
+                  <span class="slide-tag">Dessert Finale</span>
+                  <h3>Chocolate Lava Cake</h3>
+                  <p>
+                    Warm molten center, rich cocoa depth, and vanilla ice cream for the perfect finish.
+                  </p>
+                  <div class="slide-meta">
+                    <span>₹350</span>
+                    <a href="menu.html" class="btn btn-outline">View Menu</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="signature-swiper-controls">
+            <div class="swiper-button-prev signature-prev"></div>
+            <div class="swiper-pagination signature-pagination"></div>
+            <div class="swiper-button-next signature-next"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section reveal">
+      <div class="container about-grid">
+        <div class="about-image-block reveal">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80"
+            alt="Elegant restaurant interior"
+            class="about-main-image"
+          />
+          <div class="about-badge">
+            <span>Since 2014</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="section-tag">Our Story</p>
+          <h2 class="section-title">Where Fine Dining Meets Warm Hospitality</h2>
+          <p class="section-text">
+            Veloura was created around a simple idea: dining should feel elegant,
+            memorable, and deeply inviting. Every detail — from plating to service to ambience —
+            is designed to leave a lasting impression.
+          </p>
+          <p class="section-text">
+            Whether it is an intimate dinner, a celebration, or a quiet evening out,
+            our experience is built to bring people together through refined food and atmosphere.
+          </p>
+
+          <div class="about-features">
+            <div class="about-feature reveal">
+              <i class="ri-restaurant-line"></i>
+              <span>Chef-Curated Dining</span>
+            </div>
+            <div class="about-feature reveal">
+              <i class="ri-leaf-line"></i>
+              <span>Fresh Ingredients</span>
+            </div>
+            <div class="about-feature reveal">
+              <i class="ri-cup-line"></i>
+              <span>Elegant Atmosphere</span>
+            </div>
+          </div>
+
+          <a href="about.html" class="btn btn-primary">Discover Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE DISHES -->
+    <section class="signature section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="section-tag">Featured Dishes</p>
+          <h2 class="section-title">Signature Plates Worth Returning For</h2>
+          <p class="section-subtext">
+            A glimpse into our most loved dishes — crafted with precision, balance, and premium ingredients.
+          </p>
+        </div>
+
+        <div class="signature-grid">
+          <article class="dish-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=80"
+              alt="Grilled steak dish"
+              class="dish-image"
+            />
+            <div class="dish-content">
+              <div class="dish-top">
+                <h3>Flame Grilled Steak</h3>
+                <span>₹899</span>
+              </div>
+              <p>
+                Tender grilled steak served with roasted vegetables and herb butter.
+              </p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1000&q=80"
+              alt="Pasta dish"
+              class="dish-image"
+            />
+            <div class="dish-content">
+              <div class="dish-top">
+                <h3>Truffle Cream Pasta</h3>
+                <span>₹649</span>
+              </div>
+              <p>
+                Handmade pasta in rich truffle cream sauce finished with parmesan.
+              </p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1000&q=80"
+              alt="Pizza dish"
+              class="dish-image"
+            />
+            <div class="dish-content">
+              <div class="dish-top">
+                <h3>Artisan Burrata Pizza</h3>
+                <span>₹729</span>
+              </div>
+              <p>
+                Stone-baked pizza topped with burrata, basil, and cherry tomatoes.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-button center-button reveal">
+          <a href="menu.html" class="btn btn-primary">Explore Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="section-tag">Why Choose Us</p>
+          <h2 class="section-title">An Experience Beyond Dining</h2>
+        </div>
+
+        <div class="experience-grid">
+          <div class="experience-card reveal">
+            <i class="ri-award-line"></i>
+            <h3>Premium Quality</h3>
+            <p>
+              Every plate is presented with care, balance, and a touch of sophistication.
+            </p>
+          </div>
+
+          <div class="experience-card reveal">
+            <i class="ri-user-star-line"></i>
+            <h3>Expert Chefs</h3>
+            <p>
+              A team dedicated to refined cooking, memorable presentation, and consistency.
+            </p>
+          </div>
+
+          <div class="experience-card reveal">
+            <i class="ri-home-heart-line"></i>
+            <h3>Warm Ambience</h3>
+            <p>
+              Thoughtfully designed interiors that turn dinners into experiences worth remembering.
+            </p>
+          </div>
+
+          <div class="experience-card reveal">
+            <i class="ri-calendar-check-line"></i>
+            <h3>Easy Booking</h3>
+            <p>
+              Seamless reservations for intimate dinners, celebrations, and special occasions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="section-tag">Guest Reviews</p>
+          <h2 class="section-title">What Our Guests Say</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <p>
+              “A beautifully designed dining experience from start to finish.
+              The ambience, service, and food quality were exceptional.”
+            </p>
+            <h4>Riya Malhotra</h4>
+            <span>Food Blogger</span>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <p>
+              “Elegant without feeling overwhelming. It felt premium, welcoming,
+              and absolutely worth coming back for.”
+            </p>
+            <h4>Aditya Verma</h4>
+            <span>Business Owner</span>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <p>
+              “The kind of place you choose when you want the evening to feel special.
+              Beautiful atmosphere and memorable dishes.”
+            </p>
+            <h4>Neha Kapoor</h4>
+            <span>Regular Guest</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner section reveal">
+      <div class="container cta-banner-content">
+        <p class="section-tag">Reserve Your Experience</p>
+        <h2 class="section-title">Plan Your Perfect Dining Evening</h2>
+        <p class="section-text">
+          Reserve your table for intimate dinners, celebrations, and chef-curated evenings
+          designed to feel memorable from the very first moment.
+        </p>
+        <div class="hero-buttons">
+          <a href="reservation.html" class="btn btn-primary">Book a Table</a>
+          <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Veloura</a>
+        <p>
+          A premium restaurant front-end template for CreoVis, designed to impress
+          restaurant owners and attract real clients.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Reservation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:hello@veloura.com">hello@veloura.com</a></li>
+          <li><span>New Delhi, India</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-socials">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+          <a href="#" aria-label="Facebook"><i class="ri-facebook-circle-line"></i></a>
+          <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+          <a href="#" aria-label="YouTube"><i class="ri-youtube-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Veloura. Designed for CreoVis.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

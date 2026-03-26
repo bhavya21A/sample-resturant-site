@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Veloura</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Remix Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Veloura</a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="reservation.html" class="nav-link">Reservation</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="reservation.html" class="btn btn-primary desktop-btn">Book a Table</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+          <i class="ri-menu-line"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-tag">Contact Us</p>
+        <h1 class="section-title">We’d Love to Hear From You</h1>
+        <p class="section-text">
+          Make it easy for guests to reach your restaurant for reservations, special events,
+          private dining, or general enquiries.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-page">
+      <div class="container contact-page-grid">
+
+        <!-- LEFT INFO -->
+        <div class="contact-page-content">
+          <p class="section-tag">Get In Touch</p>
+          <h2 class="section-title">Visit, Call, or Send a Message</h2>
+          <p class="section-text">
+            This contact page is designed to help restaurant brands look professional
+            while giving customers a simple way to connect with the business.
+          </p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <i class="ri-map-pin-line"></i>
+              <div>
+                <h4>Address</h4>
+                <p>24 Riverside Avenue, New Delhi, India</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <i class="ri-phone-line"></i>
+              <div>
+                <h4>Phone Number</h4>
+                <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <i class="ri-mail-line"></i>
+              <div>
+                <h4>Email Address</h4>
+                <p><a href="mailto:hello@veloura.com">hello@veloura.com</a></p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <i class="ri-time-line"></i>
+              <div>
+                <h4>Opening Hours</h4>
+                <p>Mon - Fri: 12:00 PM - 11:00 PM</p>
+                <p>Sat - Sun: 11:00 AM - 12:00 AM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="contact-form-card">
+          <form class="form-grid contact-form-page">
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required />
+            </div>
+
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required />
+            </div>
+
+            <div class="form-group">
+              <input type="tel" placeholder="Phone Number" />
+            </div>
+
+            <div class="form-group">
+              <select required>
+                <option value="">Select Enquiry Type</option>
+                <option value="reservation">Reservation</option>
+                <option value="private-dining">Private Dining</option>
+                <option value="event">Event Booking</option>
+                <option value="general">General Enquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <textarea rows="6" placeholder="Your Message" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    
+
+    <!-- CONTACT HIGHLIGHTS -->
+    <!-- MAP / LOCATION BLOCK -->
+<section class="section contact-map-section">
+  <div class="container">
+    <div class="section-heading center">
+      <p class="section-tag">Our Location</p>
+      <h2 class="section-title">A Destination Worth Finding</h2>
+      <p class="section-subtext">
+        Discover where refined dining, warm ambience, and memorable evenings come together.
+      </p>
+    </div>
+
+    <div class="location-experience-card" id="locationExperienceCard">
+      <button class="location-experience-toggle" id="locationExperienceToggle" type="button" aria-expanded="false">
+        <div class="location-experience-top">
+          <div class="location-pin-wrap">
+            <span class="location-pin-glow"></span>
+            <span class="location-pin-icon">
+              <i class="ri-map-pin-2-fill"></i>
+            </span>
+          </div>
+
+          <div class="location-experience-copy">
+            <span class="location-kicker">Locate Veloura</span>
+            <h3>24 Riverside Avenue, New Delhi</h3>
+            <p>5 minutes from Connaught Place · Valet parking available</p>
+
+            <div class="location-meta-row">
+              <span><i class="ri-time-line"></i> Open today · 12 PM – 11 PM</span>
+              <span><i class="ri-road-map-line"></i> Easy city access</span>
+            </div>
+          </div>
+
+          <span class="location-open-btn" id="locationOpenBtn">
+            <i class="ri-add-line"></i>
+          </span>
+        </div>
+
+        <div class="location-route-line">
+          <span></span>
+        </div>
+
+        <div class="location-preview-tags">
+          <span>Fine Dining</span>
+          <span>Private Dining</span>
+          <span>Get Directions</span>
+        </div>
+      </button>
+
+      <div class="location-experience-map" id="locationExperienceMap">
+        <div class="location-map-frame">
+          <div class="map-badge">Find Us Here</div>
+
+          <!-- 🔧 CLIENT: Replace this location with your restaurant address -->
+          <!-- Example:
+          https://www.google.com/maps?q=Khan%20Market%20New%20Delhi&z=14&output=embed
+          -->
+
+          <iframe
+            src="https://www.google.com/maps?q=New%20Delhi%2C%20India&z=14&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen=""
+          ></iframe>
+        </div>
+
+        <div class="location-experience-footer">
+          <div class="location-address-block">
+            <h4>Veloura Location</h4>
+            <!-- 🔧 CLIENT: Replace with your restaurant’s actual address -->
+            <p>24 Riverside Avenue, New Delhi, India</p>
+          </div>
+
+          <div class="location-action-buttons">
+            <a
+              href="https://www.google.com/maps?q=New%20Delhi%2C%20India"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              Get Directions
+            </a>
+
+            <a href="reservation.html" class="btn btn-primary">
+              Book a Table
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- CTA -->
+    <section class="cta-banner section">
+      <div class="container cta-banner-content">
+        <p class="section-tag">Ready to Dine?</p>
+        <h2 class="section-title">Reserve Your Experience Today</h2>
+        <p class="section-text">
+          After answering guest questions, guide them toward the reservation page for conversion.
+        </p>
+        <div class="hero-buttons">
+          <a href="reservation.html" class="btn btn-primary">Book a Table</a>
+          <a href="menu.html" class="btn btn-outline">View Menu</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Veloura</a>
+        <p>
+          A premium restaurant front-end template for CreoVis, designed to help
+          dining brands look polished, elegant, and client-ready.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Reservation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:hello@veloura.com">hello@veloura.com</a></li>
+          <li><span>New Delhi, India</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-socials">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+          <a href="#" aria-label="Facebook"><i class="ri-facebook-circle-line"></i></a>
+          <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+          <a href="#" aria-label="YouTube"><i class="ri-youtube-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Veloura. Designed for CreoVis.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
